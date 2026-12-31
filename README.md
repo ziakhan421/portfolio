@@ -1,23 +1,5 @@
-# Zia Khan — Portfolio
+# Zia Khan — portfolio redirects
 
-Public GitHub Pages site for [Zia Khan](https://www.linkedin.com/in/ziakhan421/), Senior Full-Stack AI Developer.
+[View the live portfolio](https://ziakhan421.github.io/) or [visit its source repository](https://github.com/ziakhan421/ziakhan421.github.io).
 
-**Live:** https://ziakhan421.github.io/portfolio/
-
-## Contents
-
-- Current site at `/`
-- Resume download (`resume/ziakhan-resume.pdf`)
-- Dark / light theme
-
-## Local preview
-
-Open `index.html` in a browser, or serve the folder:
-
-```bash
-npx --yes serve .
-```
-
-## Deploy
-
-This repo is configured for GitHub Pages from the `main` branch root (`/`).
+Keep GitHub Pages enabled here for existing bookmarks. Each former page redirects to its corresponding root URL. The old sitemap lists the former locations for migration tracking. Keep the PDF at the legacy download path in sync with the main site.
